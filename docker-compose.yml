@@ -8,9 +8,8 @@ services:
       - n8n_misabot_data:/home/node/.n8n
     restart: unless-stopped
     environment:
-      - N8N_HOST=${N8N_HOST}
       - N8N_PROTOCOL=https
-      - N8N_WEBHOOK_URL=${N8N_WEBHOOK_URL}
+      - WEBHOOK_URL=${N8N_WEBHOOK_URL}
 
 volumes:
   n8n_misabot_data:
